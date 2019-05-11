@@ -21,5 +21,5 @@ _Возвращает JSON-массив, содержащий все посты 
 
 **Path Variables**
 <table>
-<tr><td><b>id</b></td><td>ID удаляемого поста</td></tr>
+<tr><td><b>id</b></td><td>ID поста</td></tr>
 </table>
