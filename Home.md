@@ -1,4 +1,4 @@
-Документация CatsApp
+# CatsApp Wiki
 ### API
 * [**Посты**](https://github.com/iodkowski/cats-app/wiki/API-%7C-Posts)
 * [**Пользователи**](https://github.com/iodkowski/cats-app/wiki/API-%7C-Users)
