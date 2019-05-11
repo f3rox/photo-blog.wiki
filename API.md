@@ -23,3 +23,19 @@ _Возвращает JSON-массив, содержащий все посты 
 <table>
 <tr><td><b>id</b></td><td>ID поста</td></tr>
 </table>
+
+## `PATCH` Обновить пост
+**URL**\
+`http://localhost:8080/posts/:id`
+
+**Path Variables**
+<table>
+<tr><td><b>id</b></td><td>ID поста</td></tr>
+</table>
+
+**Body**
+<table>
+<tr><td><b>title</b></td><td>Новый заголовок поста</td></tr>
+<tr><td><b>text</b></td><td>Новый текст поста</td></tr>
+</table>
+
