@@ -1,5 +1,5 @@
 # CatsApp Wiki
-### [API](https://github.com/iodkowski/cats-app/wiki/API)
+## [API](https://github.com/iodkowski/cats-app/wiki/API)
 * [**Посты**](https://github.com/iodkowski/cats-app/wiki/API#posts)
 * [**Пользователи**](https://github.com/iodkowski/cats-app/wiki/API#users)
 * [**Взаимодействие**](https://github.com/iodkowski/cats-app/wiki/API#social)
