@@ -1,6 +1,6 @@
 # CatsApp Wiki
-### API
-* [**Посты**](https://github.com/iodkowski/cats-app/wiki/API-%7C-Posts)
-* [**Пользователи**](https://github.com/iodkowski/cats-app/wiki/API-%7C-Users)
-* [**Social**](https://github.com/iodkowski/cats-app/wiki/API-%7C-Social)
-* [**TheCatAPI**](https://github.com/iodkowski/cats-app/wiki/TheCatAPI)
+### [API](https://github.com/iodkowski/cats-app/wiki/API)
+* [**Посты**](https://github.com/iodkowski/cats-app/wiki/API#posts)
+* [**Пользователи**](https://github.com/iodkowski/cats-app/wiki/API#users)
+* [**Social**](https://github.com/iodkowski/cats-app/wiki/API#social)
+* [**TheCatAPI**](https://github.com/iodkowski/cats-app/wiki/API#thecatapi)
