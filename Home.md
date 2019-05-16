@@ -7,3 +7,5 @@
 * [**Пользователи**](https://github.com/iodkowski/cats-app/wiki/API#users)
 * [**Взаимодействие**](https://github.com/iodkowski/cats-app/wiki/API#social)
 * [**TheCatAPI**](https://github.com/iodkowski/cats-app/wiki/API#thecatapi)
+## Общая архитектура
+![Architecture Diagram](https://user-images.githubusercontent.com/45100318/57849725-b6861480-77e4-11e9-9566-122bab83aa44.png)
