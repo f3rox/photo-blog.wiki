@@ -39,7 +39,7 @@ module.exports = db.sequelize.define(
 
 
 ## MongoDB
-### [Mongoose](https://mongoosejs.com/).
+### [Mongoose](https://mongoosejs.com/)
 Используется для взаимодействия с MongoDB.
 > _**Mongoose** - ODM-библиотека (Object Data Modelling) для работы с MongoDB, которая позволяет сопоставлять объекты классов и документы коллекций из базы данных._
 
