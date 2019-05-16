@@ -1,5 +1,5 @@
 # CatsApp Wiki
-## [Базы данных](https://github.com/iodkowski/cats-app/wiki/DB).
+## [Базы данных](https://github.com/iodkowski/cats-app/wiki/DB)
 * [**MySQL**](https://github.com/iodkowski/cats-app/wiki/DB#mysql)
 * [**MongoDB**](https://github.com/iodkowski/cats-app/wiki/DB#mongodb)
 ## [API](https://github.com/iodkowski/cats-app/wiki/API)
